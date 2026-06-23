@@ -1,0 +1,4 @@
+# Players to auto-unban when they try to join.
+# Leave empty [] to unban ALL banned players (not recommended).
+auto-unban-names:
+  - BotV3

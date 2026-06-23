@@ -1,0 +1,6 @@
+name: AutoUnban
+version: 1.0
+main: me.autounban.AutoUnban
+api-version: 1.20
+description: Automatically unbans specific players when they try to join.
+authors: [AutoUnban]
